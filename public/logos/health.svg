@@ -1,0 +1,9 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="64" fill="#071124"/>
+  <g stroke="#3FF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 560c80-200 280-240 432-64"/>
+    <path d="M512 320v320" stroke-linecap="round"/>
+    <rect x="460" y="420" width="104" height="240" rx="20"/>
+  </g>
+  <text x="512" y="920" text-anchor="middle" fill="#3FF" font-size="48" font-weight="700" font-family="Helvetica, Arial">SABAT | HEALTH</text>
+</svg>

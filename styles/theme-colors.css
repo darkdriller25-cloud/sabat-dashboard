@@ -1,0 +1,292 @@
+/* Dynamic theme color application - Complete override system */
+
+:root {
+  --theme-accent-light: var(--color-primaryLight);
+  --theme-accent: var(--color-primary);
+  --theme-secondary: var(--color-secondary);
+  --theme-text: var(--color-text);
+  --theme-text-muted: var(--color-textMuted);
+  --theme-background: var(--color-background);
+  --theme-surface: var(--color-surface);
+  --theme-border: var(--color-border);
+}
+
+/* ===== UNIVERSAL COLOR OVERRIDES ===== */
+* {
+  transition: background-color 200ms, border-color 200ms, color 200ms;
+}
+
+/* ===== TEXT COLORS ===== */
+.text-cyan-400,
+.text-cyan-500,
+.text-cyan-600 {
+  color: var(--theme-accent-light) !important;
+}
+
+.text-slate-700,
+.text-slate-600 {
+  color: var(--theme-text) !important;
+}
+
+.text-slate-500,
+.text-slate-400,
+.text-slate-400\/70,
+.text-slate-300,
+.text-slate-200 {
+  color: var(--theme-text-muted) !important;
+}
+
+.text-foreground {
+  color: var(--theme-text) !important;
+}
+
+.text-muted-foreground {
+  color: var(--theme-text-muted) !important;
+}
+
+.text-white {
+  color: white !important;
+}
+
+/* ===== BACKGROUND COLORS ===== */
+.bg-white {
+  background-color: var(--theme-surface) !important;
+}
+
+.bg-white\/95,
+.bg-white\/90,
+.bg-white\/80,
+.bg-white\/70,
+.bg-white\/60,
+.bg-white\/50,
+.bg-white\/40,
+.bg-white\/30,
+.bg-white\/20,
+.bg-white\/10 {
+  background-color: color-mix(in srgb, var(--theme-surface) 90%, var(--theme-background) 10%) !important;
+}
+
+.bg-slate-50,
+.bg-slate-100,
+.bg-slate-200,
+.bg-slate-900,
+.bg-sky-50,
+.bg-orange-50,
+.bg-purple-50 {
+  background-color: var(--theme-background) !important;
+}
+
+.bg-cyan-400,
+.bg-cyan-500,
+.bg-cyan-600 {
+  background-color: var(--theme-accent-light) !important;
+}
+
+.bg-cyan-400\/5,
+.bg-cyan-400\/10,
+.bg-cyan-400\/20,
+.bg-cyan-500\/5,
+.bg-cyan-500\/10,
+.bg-cyan-500\/20,
+.bg-orange-500\/10,
+.bg-purple-500\/10,
+.bg-sky-500\/10 {
+  background-color: color-mix(in srgb, var(--theme-accent-light) 15%, var(--theme-background)) !important;
+}
+
+.text-slate-700,
+.text-slate-600,
+.text-slate-500,
+.text-slate-400,
+.text-slate-300,
+.text-slate-200,
+.text-slate-900 {
+  color: var(--theme-text) !important;
+}
+
+.text-muted-foreground,
+.text-slate-500,
+.text-slate-400,
+.text-slate-300,
+.text-slate-200,
+.text-slate-600 {
+  color: var(--theme-text-muted) !important;
+}
+
+.border-slate-200,
+.border-slate-300,
+.border-slate-400,
+.border-slate-700,
+.border-foreground\/10,
+.border-foreground\/15,
+.border-foreground\/5 {
+  border-color: var(--theme-border) !important;
+}
+
+.bg-cyan-400\/5,
+.bg-cyan-400\/10,
+.bg-cyan-400\/20,
+.bg-cyan-500\/5,
+.bg-cyan-500\/10,
+.bg-cyan-500\/20 {
+  background-color: color-mix(in srgb, var(--theme-accent-light) 15%, var(--theme-background)) !important;
+}
+
+.via-white\/80 {
+  --tw-gradient-stops: var(--tw-gradient-from), color-mix(in srgb, var(--theme-surface) 80%, var(--theme-background) 20%), var(--tw-gradient-to) !important;
+}
+
+.to-slate-50 {
+  --tw-gradient-to: var(--theme-background) !important;
+}
+
+.bg-background {
+  background-color: var(--theme-background) !important;
+}
+
+.bg-card {
+  background-color: var(--theme-surface) !important;
+}
+
+.bg-foreground\/5 {
+  background-color: color-mix(in srgb, var(--theme-text) 5%, var(--theme-background)) !important;
+}
+
+/* ===== BORDER COLORS ===== */
+.border-cyan-400,
+.border-cyan-500,
+.border-cyan-600 {
+  border-color: var(--theme-accent-light) !important;
+}
+
+.border-cyan-500\/20,
+.border-cyan-500\/30,
+.border-cyan-400\/30 {
+  border-color: color-mix(in srgb, var(--theme-accent-light) 30%, transparent) !important;
+}
+
+.border-slate-200,
+.border-slate-300,
+.border-slate-400,
+.border-slate-700 {
+  border-color: var(--theme-border) !important;
+}
+
+.border-border,
+.border-foreground\/10 {
+  border-color: var(--theme-border) !important;
+}
+
+/* ===== HOVER STATES ===== */
+.hover\:bg-cyan-500:hover {
+  background-color: var(--theme-accent-light) !important;
+}
+
+.hover\:bg-slate-50:hover {
+  background-color: var(--theme-background) !important;
+}
+
+.hover\:bg-foreground\/5:hover {
+  background-color: color-mix(in srgb, var(--theme-text) 5%, var(--theme-background)) !important;
+}
+
+.hover\:text-cyan-600:hover {
+  color: var(--theme-accent) !important;
+}
+
+/* ===== CARD STYLING ===== */
+[class*='rounded-3xl'] {
+  background-color: var(--theme-surface) !important;
+  transition: all 200ms;
+}
+
+/* ===== RING AND SHADOW COLORS ===== */
+.ring-cyan-500 {
+  --tw-ring-color: var(--theme-accent-light) !important;
+}
+
+.ring-slate-300 {
+  --tw-ring-color: var(--theme-border) !important;
+}
+
+/* ===== GRADIENT OVERLAYS ===== */
+.from-cyan-500\/10,
+.from-cyan-500\/20,
+.from-cyan-400\/10 {
+  --tw-gradient-from: color-mix(in srgb, var(--theme-accent-light) 15%, var(--theme-background)) !important;
+}
+
+.from-foreground\/5 {
+  --tw-gradient-from: color-mix(in srgb, var(--theme-text) 5%, var(--theme-background)) !important;
+}
+
+.to-transparent {
+  --tw-gradient-to: transparent !important;
+}
+
+/* ===== BODY AND HTML ===== */
+body {
+  background-color: var(--theme-background) !important;
+  color: var(--theme-text) !important;
+}
+
+html {
+  background-color: var(--theme-background) !important;
+  color: var(--theme-text) !important;
+}
+
+/* ===== GRADIENTS ===== */
+.bg-gradient-to-br {
+  --tw-gradient-from: var(--theme-background) !important;
+}
+
+/* ===== INTERACTIVE ELEMENTS ===== */
+a {
+  color: var(--theme-accent-light);
+  transition: color 200ms;
+}
+
+a:hover {
+  color: var(--theme-accent);
+}
+
+button,
+[role='button'] {
+  transition: all 200ms;
+}
+
+/* ===== BACKDROP BLUR OVERLAYS ===== */
+.backdrop-blur-xl {
+  background-color: color-mix(in srgb, var(--theme-surface) 95%, transparent) !important;
+}
+
+.bg-background\/70 {
+  background-color: color-mix(in srgb, var(--theme-background) 70%, transparent) !important;
+}
+
+.bg-background\/60 {
+  background-color: color-mix(in srgb, var(--theme-background) 60%, transparent) !important;
+}
+
+.bg-background\/95 {
+  background-color: color-mix(in srgb, var(--theme-background) 95%, transparent) !important;
+}
+
+/* ===== SPECIFIC COMPONENT COLORS ===== */
+.rounded-2xl,
+.rounded-3xl,
+.rounded-xl,
+.rounded-lg {
+  transition: all 200ms;
+}
+
+/* Ensure badge/pill backgrounds use theme */
+[class*='badge'],
+[class*='pill'],
+[class*='tag'] {
+  background-color: color-mix(in srgb, var(--theme-accent-light) 15%, var(--theme-background)) !important;
+  color: var(--theme-accent-light) !important;
+}
+
+
+

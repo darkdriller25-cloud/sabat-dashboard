@@ -1,0 +1,15 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="64" fill="#071124"/>
+  <g stroke="#39F" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)">
+    <path d="M200 800V640a120 120 0 0 1 120-120h384a120 120 0 0 1 120 120v160" stroke-linecap="round"/>
+    <path d="M320 320c60-120 200-160 360-40" stroke-linecap="round"/>
+    <circle cx="512" cy="488" r="28" fill="#071124" stroke="#7DF" stroke-width="12"/>
+  </g>
+  <text x="512" y="920" text-anchor="middle" fill="#39F" font-size="48" font-weight="700" font-family="Helvetica, Arial">SABAT | TRAVEL</text>
+  <defs>
+    <filter id="g" x="0" y="0" width="1024" height="1024" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feBlend in="SourceGraphic" in2="b"/>
+    </filter>
+  </defs>
+</svg>

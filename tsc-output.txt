@@ -1,0 +1,39 @@
+﻿node.exe : npm warn Unknown cli config "--noEmit". This will stop working in 
+the next major version of npm.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...version of npm. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+app/dashboard/admin/agencies/[id]/page.tsx(155,24): error TS2551: Property 'subscription_start' does not exist on type 'Partial<Agency>'. Did you mean 'subscription_status'?
+app/dashboard/admin/agencies/[id]/page.tsx(155,94): error TS2551: Property 'subscription_start' does not exist on type 'Partial<Agency>'. Did you mean 'subscription_status'?
+app/dashboard/admin/agencies/[id]/page.tsx(156,24): error TS2339: Property 'subscription_end' does not exist on type 'Partial<Agency>'.
+app/dashboard/admin/agencies/[id]/page.tsx(156,90): error TS2339: Property 'subscription_end' does not exist on type 'Partial<Agency>'.
+app/dashboard/admin/agencies/[id]/page.tsx(712,29): error TS2322: Type 'number[]' is not assignable to type 'string | number | readonly string[] | undefined'.
+  Type 'number[]' is not assignable to type 'readonly string[]'.
+    Type 'number' is not assignable to type 'string'.
+app/dashboard/admin/agencies/[id]/page.tsx(797,110): error TS2339: Property 'status' does not exist on type 'Employee'.
+app/dashboard/admin/agencies/[id]/page.tsx(797,172): error TS2339: Property 'status' does not exist on type 'Employee'.
+app/dashboard/admin/agencies/[id]/page.tsx(798,34): error TS2339: Property 'status' does not exist on type 'Employee'.
+app/dashboard/admin/agencies/[id]/page.tsx(798,47): error TS2339: Property 'status' does not exist on type 'Employee'.
+app/dashboard/admin/agencies/[id]/page.tsx(798,84): error TS2339: Property 'status' does not exist on type 'Employee'.
+app/dashboard/admin/employees/page.tsx(92,20): error TS18048: 'userContext.agency_id' is possibly 'undefined'.
+app/dashboard/admin/page.tsx(386,80): error TS2554: Expected 2-3 arguments, but got 1.
+app/dashboard/admin/page.tsx(387,80): error TS2554: Expected 2-3 arguments, but got 1.
+app/dashboard/notifications/page.tsx(29,23): error TS2554: Expected 2-3 arguments, but got 1.
+app/tours/[id]/page.tsx(20,18): error TS2322: Type 'string | string[]' is not assignable to type 'string | number'.
+  Type 'string[]' is not assignable to type 'string | number'.
+components/dashboard/tasks/TaskAttachments.tsx(85,13): error TS2353: Object literal may only specify known properties, and 'onUploadProgress' does not exist in type 'RequestInit'.
+components/dashboard/tasks/TaskPanel.tsx(131,41): error TS2322: Type 'string | number | null | undefined' is not assignable to type 'number | null | undefined'.
+  Type 'string' is not assignable to type 'number'.
+components/dashboard/tasks/TaskPanel.tsx(161,261): error TS2322: Type 'string | number | null | undefined' is not assignable to type 'number | null | undefined'.
+  Type 'string' is not assignable to type 'number'.
+components/dashboard/tasks/TaskUpdatesSection.tsx(412,27): error TS2339: Property 'attachments' does not exist on type 'TaskUpdate'.
+components/dashboard/tasks/TaskUpdatesSection.tsx(412,49): error TS2339: Property 'attachments' does not exist on type 'TaskUpdate'.
+components/dashboard/tasks/TaskUpdatesSection.tsx(416,33): error TS2339: Property 'attachments' does not exist on type 'TaskUpdate'.
+components/dashboard/tour-details-view.tsx(17,26): error TS2307: Cannot find module './media-gallery' or its corresponding type declarations.
+components/dashboard/tour-details-view.tsx(18,25): error TS2307: Cannot find module './tasks-kanban' or its corresponding type declarations.
+components/dashboard/tour-details-view.tsx(19,26): error TS2307: Cannot find module './metrics-panel' or its corresponding type declarations.
+components/dashboard/tour-details-view.tsx(20,28): error TS2307: Cannot find module './employee-status' or its corresponding type declarations.

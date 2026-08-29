@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "app/dashboard/agency/**/*.tsx",
+    "app/dashboard/agency/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

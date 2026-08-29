@@ -1,0 +1,9 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="64" fill="#071124"/>
+  <g stroke="#7DF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 720h624"/>
+    <path d="M320 480h384v-160h-384z"/>
+    <circle cx="512" cy="600" r="20" fill="#071124" stroke="#7DF" stroke-width="12"/>
+  </g>
+  <text x="512" y="920" text-anchor="middle" fill="#7DF" font-size="48" font-weight="700" font-family="Helvetica, Arial">SABAT | BUSINESS</text>
+</svg>
